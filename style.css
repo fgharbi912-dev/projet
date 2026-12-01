@@ -1,0 +1,375 @@
+:root {
+  --primary: #087f8c;
+  --primary-dark: #05636d;
+  --secondary: #f4a261;
+  --background: #f5f8fa;
+  --surface: #ffffff;
+  --text: #24343b;
+  --muted: #667780;
+  --border: #dce5e9;
+  --shadow: 0 8px 24px rgba(20, 55, 65, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 7%;
+  background: var(--surface);
+  box-shadow: 0 2px 12px rgba(20, 55, 65, 0.07);
+}
+
+.logo {
+  color: var(--primary);
+  font-size: 1.55rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+nav a {
+  color: var(--text);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--primary);
+}
+
+
+main {
+  width: min(1100px, 88%);
+  min-height: 65vh;
+  margin: 42px auto;
+}
+
+section {
+  margin: 42px 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: #183b43;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+h3 {
+  margin: 14px 0 8px;
+  font-size: 1.2rem;
+}
+
+p {
+  color: var(--muted);
+}
+
+
+main a,
+button {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+main a:not(.card a) {
+  color: var(--primary-dark);
+}
+
+.hero a,
+button {
+  display: inline-block;
+  padding: 12px 21px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--primary);
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero a:hover,
+button:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+
+.hero {
+  padding: 75px 7%;
+  border-radius: 18px;
+  color: #ffffff;
+  background: linear-gradient(120deg, #075e68, #0b9aa1);
+  box-shadow: var(--shadow);
+}
+
+.hero p {
+  max-width: 700px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.hero p:first-child {
+  margin-bottom: 12px;
+  color: #ffe0b8;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  max-width: 780px;
+  color: #ffffff;
+}
+
+.hero a {
+  margin-top: 12px;
+  color: #17383d;
+  background: #ffffff;
+}
+
+.hero a:hover {
+  background: #f1f5f6;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(20, 55, 65, 0.14);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #e6eef0;
+}
+
+.card h3,
+.card p,
+.card a {
+  margin-right: 18px;
+  margin-left: 18px;
+}
+
+.card p {
+  min-height: 52px;
+}
+
+.card a {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--primary-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.detail-image {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  margin: 24px 0;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: var(--shadow);
+}
+
+
+.search-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+
+form {
+  display: grid;
+  gap: 10px;
+  max-width: 650px;
+  margin: 26px 0;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+label {
+  margin-top: 8px;
+  color: #29464e;
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #cbd8dd;
+  border-radius: 8px;
+  outline: none;
+  color: var(--text);
+  background: #ffffff;
+  font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.12);
+}
+
+textarea {
+  resize: vertical;
+}
+
+form button {
+  justify-self: start;
+  margin-top: 12px;
+}
+
+#contact-status,
+#login-status,
+#register-status,
+#reservation-message {
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 28px 7%;
+  text-align: center;
+  background: #173b43;
+}
+
+footer p {
+  margin: 7px 0;
+  color: #d9e6e8;
+}
+
+footer strong {
+  color: #ffffff;
+}
+
+footer a {
+  color: #ffd2a3;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 760px) {
+  header {
+    flex-direction: column;
+    padding: 18px 5%;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  nav a {
+    font-size: 0.88rem;
+  }
+
+  main {
+    width: 92%;
+    margin: 28px auto;
+  }
+
+  .hero {
+    padding: 48px 7%;
+  }
+
+  form {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo {
+    font-size: 1.35rem;
+  }
+
+  nav {
+    gap: 8px 11px;
+  }
+
+  .hero {
+    padding: 38px 6%;
+  }
+
+  .card img {
+    height: 170px;
+  }
+}
