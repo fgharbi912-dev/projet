@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | ExploreTunisia</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">ExploreTunisia</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="circuits.html">Circuits</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Connexion</a>
+  </nav>
+</header>
+<main>
+  <h1>Nos destinations</h1>
+  <p>Partez a la decouverte des differentes regions de la Tunisie.</p>
+  <section class="search-area">
+    <label for="destination-search">Rechercher une destination</label>
+    <input type="search" id="destination-search" name="search" placeholder="Exemple : Djerba">
+    <label for="region">Choisir une region</label>
+    <select id="region" name="region">
+      <option value="">Toutes les regions</option>
+      <option value="nord">Nord</option>
+      <option value="centre">Centre</option>
+      <option value="sud">Sud</option>
+      <option value="est">Est</option>
+    </select>
+  </section>
+  <section class="cards">
+    <article class="card">
+      <img src="sidi-bou-said.jpg.png" alt="Sidi Bou Said">
+      <h2>Sidi Bou Said</h2><p>Nord - Village traditionnel et vue sur la Mediterranee.</p>
+      <a href="details.html?destination=sidi-bou-said">Consulter</a></article>
+    <article class="card"><img src="tabarka.jpg.png" alt="Tabarka"><h2>Tabarka</h2>
+      <p>Nord - Plages, forets et paysages cotiers.</p>
+      <a href="details.html?destination=tabarka">Consulter</a></article>
+    <article class="card"><img src="kairouan.jpg.png" alt="Kairouan"><h2>Kairouan</h2>
+      <p>Centre - Histoire, architecture et artisanat.</p>
+      <a href="details.html?destination=kairouan">Consulter</a></article>
+    <article class="card"><img src="hammamet.jpg.png" alt="Hammamet">
+      <h2>Hammamet</h2><p>Est - Plages, medina et loisirs.</p>
+      <a href="details.html?destination=hammamet">Consulter</a></article>
+    <article class="card"><img src="djerba.jpg.png" alt="Djerba">
+      <h2>Djerba</h2><p>Est - ile touristique et patrimoine culturel.</p>
+      <a href="details.html?destination=djerba">Consulter</a></article>
+    <article class="card"><img src="tozeur.jpg.png" alt="Tozeur"><h2>Tozeur</h2>
+      <p>Sud - Oasis, palmeraies et desert.</p><a href="details.html?destination=tozeur">Consulter</a>
+    </article>
+  </section>
+</main>
+<footer>
+  <p><strong>ExploreTunisia</strong> - Decouvrez la Tunisie autrement.</p>
+  <p>Projet realise par Fares Gharbi - ISET Beja, 2026-2027.</p>
+  <p><a href="contact.html">Nous contacter</a></p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

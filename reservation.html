@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation | ExploreTunisia</title>
+ 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">ExploreTunisia</a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="circuits.html">Circuits</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Connexion</a>
+  </nav>
+</header>
+<main>
+  <h1>Reserver un sejour ou une visite guidee</h1>
+  <p>Veuillez remplir les informations suivantes pour envoyer votre demande.</p>
+  <form id="reservation-form">
+    <label for="full-name">Nom et prenom</label>
+    <input type="text" id="full-name" name="fullName" required>
+    <label for="email">Adresse e-mail</label>
+    <input type="email" id="email" name="email" required>
+    <label for="phone">Telephone</label>
+    <input type="tel" id="phone" name="phone" required>
+    <label for="reservation-type">Type de reservation</label>
+    <select id="reservation-type" name="reservationType" required>
+      <option value="">Choisir</option><option value="hotel">Sejour a l'hotel</option><option value="circuit">Circuit touristique</option><option value="guided-tour">Visite guidée</option>
+    </select>
+    <label for="destination">Destination / Circuit</label>
+    <input type="text" id="destination" name="destination" required>
+    <label for="date">Date souhaitee</label>
+    <input type="date" id="date" name="date" required>
+    <label for="people">Nombre de personnes</label>
+    <input type="number" id="people" name="people" min="1" max="30" required>
+    <label for="message">Informations complementaires</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+    <button type="submit">Envoyer la demande</button>
+  </form>
+  <p id="reservation-message" aria-live="polite"></p>
+</main>
+<footer>
+  <p><strong>ExploreTunisia</strong> - Decouvrez la Tunisie autrement.</p>
+  <p>Projet realise par Fares Gharbi - ISET Beja, 2026-2027.</p>
+  <p><a href="contact.html">Nous contacter</a></p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
